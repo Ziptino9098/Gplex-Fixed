@@ -1,4 +1,4 @@
-**GitHub Gplex Extended is out of date most of the time and is sometimes still updated. It is recommended to use the website instead**
+# **GitHub Gplex Extended is out of date most of the time and is sometimes still updated. It is recommended to use the website instead**
 Official Website: https://gplexextended.com
 
 
